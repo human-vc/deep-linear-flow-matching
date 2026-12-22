@@ -1,0 +1,86 @@
+{
+ "balanced_pos_N2_fail_share": 1.0,
+ "balanced_pos_N2_final_loss_t0.3": 0.2827102803738317,
+ "balanced_pos_N2_phi2half_t0.3": 0.2827102803738317,
+ "balanced_pos_N3_fail_share": 1.0,
+ "balanced_pos_N3_final_loss_t0.3": 0.28271028037559853,
+ "balanced_pos_N3_phi2half_t0.3": 0.2827102803738317,
+ "random_N1_median_steps_t0.2": 169.5,
+ "random_N1_median_steps_t2/3": 150.5,
+ "random_N2_median_steps_t0.2": 126.0,
+ "random_N2_median_steps_t2/3": 705.5,
+ "random_N3_median_steps_t0.2": 143.0,
+ "random_N3_median_steps_t2/3": 5121.0,
+ "exp2_slope_err_vs_m": -0.49547094785080126,
+ "exp2_err_m50": 0.3501813699344584,
+ "exp2_err_m12800": 0.023025044247307207,
+ "exp3_rows": [
+  {
+   "iter": 0,
+   "velocity_excess": 1.3165097580521488,
+   "kl": 0.4740183621059889
+  },
+  {
+   "iter": 10,
+   "velocity_excess": 0.9184263424087511,
+   "kl": 0.35108587567100175
+  },
+  {
+   "iter": 20,
+   "velocity_excess": 0.6308216281752559,
+   "kl": 0.23565399179722574
+  },
+  {
+   "iter": 40,
+   "velocity_excess": 0.2643311391669351,
+   "kl": 0.07524741035681831
+  },
+  {
+   "iter": 80,
+   "velocity_excess": 0.05986105905710879,
+   "kl": 0.005110781718511301
+  },
+  {
+   "iter": 160,
+   "velocity_excess": 0.005852090420229142,
+   "kl": 0.00010198983655440152
+  },
+  {
+   "iter": 320,
+   "velocity_excess": 0.0006838215441230791,
+   "kl": 8.413213307974341e-07
+  },
+  {
+   "iter": 640,
+   "velocity_excess": 0.00020794949543613306,
+   "kl": 3.286978278640735e-06
+  },
+  {
+   "iter": 1280,
+   "velocity_excess": 2.1982474718032144e-05,
+   "kl": 5.47382709240431e-07
+  },
+  {
+   "iter": 2560,
+   "velocity_excess": 2.2316676361604668e-08,
+   "kl": 1.7247965571495514e-09
+  },
+  {
+   "iter": 5120,
+   "velocity_excess": 1.6568758648417866e-13,
+   "kl": 1.1303896972884202e-09
+  },
+  {
+   "iter": 10240,
+   "velocity_excess": 4.192290834406121e-21,
+   "kl": 1.1327473371353883e-09
+  },
+  {
+   "iter": 20480,
+   "velocity_excess": 2.0635945651473368e-30,
+   "kl": 1.1327484503602977e-09
+  }
+ ],
+ "exp3_kl_floor_exact_field": 1.1327484503636858e-09,
+ "exp3_slope_logKL_vs_logvel": 1.1704629502081614
+}
